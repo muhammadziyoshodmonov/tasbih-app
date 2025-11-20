@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+h1 {
+    color: #1e3c72;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.counter-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.count {
+    font-size: 80px;
+    font-weight: bold;
+    color: #1e3c72;
+}
+
+.target {
+    font-size: 36px;
+    color: #999;
+}
+
+.zikr-text {
+    font-size: 24px;
+    color: #2a5298;
+    margin-bottom: 20px;
+    font-weight: bold;
+    min-height: 30px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #f0f0f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #1e3c72 0%, #2a5298 100%);
+    width: 0%;
+    transition: width 0.3s;
+}
+
+.count-btn {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    border: none;
+    font-size: 32px;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(30, 60, 114, 0.3);
+}
+
+.count-btn:hover {
+    transform: scale(1.05);
+}
+
+.count-btn:active {
+    transform: scale(0.95);
+}
+
+.presets {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.presets button {
+    padding: 10px 20px;
+    border: 2px solid #1e3c72;
+    background: white;
+    color: #1e3c72;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.presets button:hover {
+    background: #1e3c72;
+    color: white;
+}
+
+.zikr-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.zikr-buttons button {
+    padding: 12px;
+    border: 2px solid #2a5298;
+    background: white;
+    color: #2a5298;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: all 0.3s;
+}
+
+.zikr-buttons button:hover {
+    background: #2a5298;
+    color: white;
+}
+
+.reset-btn {
+    padding: 12px 40px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.reset-btn:hover {
+    background: #c82333;
+    transform: scale(1.05);
+}

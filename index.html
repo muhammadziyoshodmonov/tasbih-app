@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📿 Tasbih</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📿 Elektron Tasbih</h1>
+        
+        <div class="counter-display">
+            <div class="count" id="count">0</div>
+            <div class="target">/ <span id="target">33</span></div>
+        </div>
+        
+        <div class="zikr-text" id="zikrText">SubhanAllah</div>
+        
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        
+        <button class="count-btn" onclick="increment()">
+            ☝️ TAP
+        </button>
+        
+        <div class="presets">
+            <button onclick="setTarget(33)">33</button>
+            <button onclick="setTarget(99)">99</button>
+            <button onclick="setTarget(100)">100</button>
+        </div>
+        
+        <div class="zikr-buttons">
+            <button onclick="setZikr('SubhanAllah')">سُبْحَانَ اللّٰهِ</button>
+            <button onclick="setZikr('Alhamdulillah')">اَلْحَمْدُ لِلّٰهِ</button>
+            <button onclick="setZikr('Allahu Akbar')">اَللّٰهُ اَكْبَرُ</button>
+        </div>
+        
+        <button class="reset-btn" onclick="reset()">🔄 Reset</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
